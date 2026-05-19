@@ -5,7 +5,7 @@ const TempInfo = ({humidity,feelsLike,wind}) => {
     <div className="self-center  ">
       <h3>{`Feels like : ${feelsLike}°c`}</h3>
       <h3>{`Humidity:${humidity}%`}</h3>
-    <h3>{`Wind ${wind} km/h`}</h3>
+    <h3>{`Wind ${wind} miles/h`}</h3>
     </div>
   );
 };
